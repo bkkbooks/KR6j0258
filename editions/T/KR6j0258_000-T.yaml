@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0258/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 千手千眼觀世音菩薩姥陀羅尼身經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1058.xml
+    old_id: T20n1058
+hash: sha256:5a4fea86b4d68d6ab2c8c9f859f7be3c3083d6f1747523807b2e0fb76f84972c
