@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0258/v1
 canonical_location: https://kanripo.org/bkk/KR6j0258/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 千手千眼觀世音菩薩姥陀羅尼身經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0258_000.yaml, hash: 'sha256:5a4fea86b4d68d6ab2c8c9f859f7be3c3083d6f1747523807b2e0fb76f84972c'}
-  - {seq: 1, filename: KR6j0258_001.yaml, hash: 'sha256:b1996ca06c54d58446276aae376bce9a832b2b39bae95f30fe480cd8b4e84da4'}
+  - {seq: 1, filename: KR6j0258_001.yaml, hash: 'sha256:8251326dd522b38b82217037f2e6d78b1e29ed7b3c726e754ba68b6f498f2d9c'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0258_000.markers.yaml, hash: 'sha256:c05eda7031f9c25705e6dc3c127a8898e85570e3617edc15a15e4ccfb7f1b19b'}
-  - {seq: 1, role: markers, filename: assets/KR6j0258_001.markers.yaml, hash: 'sha256:c771cc6e4e365172224ffc1e6bdb3e0049b09e8195f586fc3eeaca931cfa61e2'}
+  - {seq: 1, role: markers, filename: assets/KR6j0258_001.markers.yaml, hash: 'sha256:365b2ac8c0bf8163357fbe46a2c0e274de8ebf418db5d796f6ee6f6b4cf56ce2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -295,4 +295,7 @@ table_of_contents:
   label: 24 神變自在印
   type: mulu
   level: 1
-hash: sha256:f94e313ac84be0e892c905c0d1d42eb826e5bee4a196934883a4cfc65e612c4f
+hash: sha256:e14a057f63cae8335356a87103480a3e0be8968f2f3180d825b6c81f61dbb0b3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
